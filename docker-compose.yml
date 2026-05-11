@@ -1,0 +1,89 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: nexusops-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: nexusops
+      POSTGRES_USER: nexusops
+      POSTGRES_PASSWORD: nexusops_secure
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: nexusops-server
+    ports:
+      - "5000:5000"
+    environment:
+      PORT: 5000
+      JWT_SECRET: nexusops_prod_secret_change_me
+      ADMIN_EMAIL: admin@nexusops.local
+      ADMIN_PASSWORD: Admin@123
+      AGENT_API_KEY: nexusops-agent-key-demo
+      DATABASE_URL: postgres://nexusops:nexusops_secure@postgres:5432/nexusops
+    volumes:
+      - ./server/storage:/app/storage
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - postgres
+    restart: unless-stopped
+
+  client:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    container_name: nexusops-client
+    ports:
+      - "8080:80"
+    depends_on:
+      - server
+    restart: unless-stopped
+
+  agent-web:
+    build:
+      context: ./agent
+      dockerfile: Dockerfile
+    container_name: nexusops-agent-web
+    environment:
+      AGENT_NAME: WEB-01
+      NEXUSOPS_SERVER_URL: http://server:5000/api/agent/report
+      AGENT_API_KEY: nexusops-agent-key-demo
+    depends_on:
+      - server
+    restart: unless-stopped
+
+  agent-db:
+    build:
+      context: ./agent
+      dockerfile: Dockerfile
+    container_name: nexusops-agent-db
+    environment:
+      AGENT_NAME: DB-01
+      NEXUSOPS_SERVER_URL: http://server:5000/api/agent/report
+      AGENT_API_KEY: nexusops-agent-key-demo
+    depends_on:
+      - server
+    restart: unless-stopped
+
+  agent-mail:
+    build:
+      context: ./agent
+      dockerfile: Dockerfile
+    container_name: nexusops-agent-mail
+    environment:
+      AGENT_NAME: MAIL-01
+      NEXUSOPS_SERVER_URL: http://server:5000/api/agent/report
+      AGENT_API_KEY: nexusops-agent-key-demo
+    depends_on:
+      - server
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1778338819384.2217,
+    "severity": "critical",
+    "type": "simulated_alert",
+    "message": "Alerte critique simulée",
+    "timestamp": "2026-05-09T15:00:19.384Z"
+  },
+  {
+    "id": 1778338811799.0222,
+    "severity": "critical",
+    "type": "simulated_alert",
+    "message": "Alerte critique simulée",
+    "timestamp": "2026-05-09T15:00:11.799Z"
+  },
+  {
+    "id": 1778336741360.5522,
+    "severity": "medium",
+    "type": "container_stopped",
+    "message": "Container arrêté : 26944909208d6b99aa684438d1b2b5a4fc2856c6bdadd58d91bc20ecaa1860f4",
+    "timestamp": "2026-05-09T14:25:41.360Z"
+  },
+  {
+    "id": 1778336733305.883,
+    "severity": "medium",
+    "type": "container_stopped",
+    "message": "Container arrêté : ea0f71cc292d7373865d29c15411f1526b137b403c36644a91edc87c93577653",
+    "timestamp": "2026-05-09T14:25:33.305Z"
+  },
+  {
+    "id": 1778336726761.0425,
+    "severity": "medium",
+    "type": "container_stopped",
+    "message": "Container arrêté : 9833722e0f54b6c8b3a7ce01f81b468e3bc3f11fc1045c3ebc1507333785024f",
+    "timestamp": "2026-05-09T14:25:26.761Z"
+  },
+  {
+    "id": 1778336318244.5208,
+    "severity": "medium",
+    "type": "container_stopped",
+    "message": "Container arrêté : 89b026d8b656924752278c70e55244ea573edd5f5f3e10e686c0934c1f459736",
+    "timestamp": "2026-05-09T14:18:38.244Z"
+  },
+  {
+    "id": 1778335927514.9666,
+    "severity": "critical",
+    "type": "simulated_alert",
+    "message": "Alerte critique simulée",
+    "timestamp": "2026-05-09T14:12:07.514Z"
+  },
+  {
+    "id": 1778335452945.9673,
+    "severity": "medium",
+    "type": "container_stopped",
+    "message": "Container arrêté : a4bcb399feb1e37784f6f8ab4d33dc4a3bc93a02a633e4341c54fd5846a9a7b2",
+    "timestamp": "2026-05-09T14:04:12.945Z"
+  },
+  {
+    "id": 1778335447441.7234,
+    "severity": "medium",
+    "type": "container_stopped",
+    "message": "Container arrêté : 30dbd97a4b4461f498acb310d42c8a5d5d2fad4e7985a10fb37ec358b32be396",
+    "timestamp": "2026-05-09T14:04:07.441Z"
+  },
+  {
+    "id": 1778270705210.1143,
+    "severity": "critical",
+    "type": "simulated_alert",
+    "message": "Alerte critique simulée",
+    "timestamp": "2026-05-08T20:05:05.210Z"
+  },
+  {
+    "id": 1778164079161.2422,
+    "severity": "high",
+    "type": "login_failed",
+    "message": "Tentative de connexion refusée : admin@nexusops.local",
+    "timestamp": "2026-05-07T14:27:59.161Z"
+  },
+  {
+    "id": 1778161169708.3518,
+    "severity": "high",
+    "type": "login_failed",
+    "message": "Tentative de connexion refusée : admin@nexusops.local",
+    "timestamp": "2026-05-07T13:39:29.708Z"
+  },
+  {
+    "id": 1778161167312.483,
+    "severity": "high",
+    "type": "login_failed",
+    "message": "Tentative de connexion refusée : admin@nexusops.local",
+    "timestamp": "2026-05-07T13:39:27.312Z"
+  },
+  {
+    "id": 1778161162803.5107,
+    "severity": "high",
+    "type": "login_failed",
+    "message": "Tentative de connexion refusée : admin@nexusops.local",
+    "timestamp": "2026-05-07T13:39:22.803Z"
+  }
+]

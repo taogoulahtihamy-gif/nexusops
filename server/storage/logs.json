@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1778523556423.1694,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:16.423Z"
+  },
+  {
+    "id": 1778523556373.8364,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:16.373Z"
+  },
+  {
+    "id": 1778523555277.536,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:19:15.277Z"
+  },
+  {
+    "id": 1778523555258.8003,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:19:15.258Z"
+  },
+  {
+    "id": 1778523555050.8547,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:19:15.050Z"
+  },
+  {
+    "id": 1778523553287.7522,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:13.287Z"
+  },
+  {
+    "id": 1778523553234.63,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:13.234Z"
+  },
+  {
+    "id": 1778523552298.5635,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:19:12.298Z"
+  },
+  {
+    "id": 1778523552290.6484,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:19:12.290Z"
+  },
+  {
+    "id": 1778523552047.456,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:19:12.047Z"
+  },
+  {
+    "id": 1778523549989.8472,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:09.989Z"
+  },
+  {
+    "id": 1778523549983.5237,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:09.983Z"
+  },
+  {
+    "id": 1778523549265.3096,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:19:09.265Z"
+  },
+  {
+    "id": 1778523549263.1416,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:19:09.263Z"
+  },
+  {
+    "id": 1778523549050.3584,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:19:09.050Z"
+  },
+  {
+    "id": 1778523547270.295,
+    "type": "warning",
+    "message": "CPU — CPU critique : 100%",
+    "timestamp": "2026-05-11T18:19:07.270Z"
+  },
+  {
+    "id": 1778523547270.1018,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:07.270Z"
+  },
+  {
+    "id": 1778523546882.492,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:06.882Z"
+  },
+  {
+    "id": 1778523546308.9712,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:19:06.308Z"
+  },
+  {
+    "id": 1778523546282.7021,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:19:06.282Z"
+  },
+  {
+    "id": 1778523546191.4868,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:19:06.191Z"
+  },
+  {
+    "id": 1778523544242.0906,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:04.242Z"
+  },
+  {
+    "id": 1778523544221.3645,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:04.221Z"
+  },
+  {
+    "id": 1778523543267.9243,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:19:03.267Z"
+  },
+  {
+    "id": 1778523543265.1516,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:19:03.265Z"
+  },
+  {
+    "id": 1778523543039.3457,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:19:03.039Z"
+  },
+  {
+    "id": 1778523541000.9375,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:01.000Z"
+  },
+  {
+    "id": 1778523540995.8164,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:19:00.995Z"
+  },
+  {
+    "id": 1778523540274.6125,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:19:00.274Z"
+  },
+  {
+    "id": 1778523540251.1555,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:19:00.251Z"
+  },
+  {
+    "id": 1778523540049.1587,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:19:00.049Z"
+  },
+  {
+    "id": 1778523538239.624,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:58.239Z"
+  },
+  {
+    "id": 1778523538234.4275,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:58.234Z"
+  },
+  {
+    "id": 1778523537307.7915,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:57.307Z"
+  },
+  {
+    "id": 1778523537298.7405,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:57.298Z"
+  },
+  {
+    "id": 1778523537035.5205,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:57.035Z"
+  },
+  {
+    "id": 1778523534984.8557,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:54.984Z"
+  },
+  {
+    "id": 1778523534977.7703,
+    "type": "warning",
+    "message": "CPU — CPU critique : 81%",
+    "timestamp": "2026-05-11T18:18:54.977Z"
+  },
+  {
+    "id": 1778523534976.4578,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:54.976Z"
+  },
+  {
+    "id": 1778523534247.3943,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:54.247Z"
+  },
+  {
+    "id": 1778523534243.4937,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:54.243Z"
+  },
+  {
+    "id": 1778523534109.3208,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:54.109Z"
+  },
+  {
+    "id": 1778523532321.6365,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:52.321Z"
+  },
+  {
+    "id": 1778523532229.8506,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:52.229Z"
+  },
+  {
+    "id": 1778523531268.7961,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:51.268Z"
+  },
+  {
+    "id": 1778523531262.1863,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:51.262Z"
+  },
+  {
+    "id": 1778523531047.5427,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:51.047Z"
+  },
+  {
+    "id": 1778523529241.3752,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:49.241Z"
+  },
+  {
+    "id": 1778523529198.7134,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:49.198Z"
+  },
+  {
+    "id": 1778523528239.4563,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:48.239Z"
+  },
+  {
+    "id": 1778523528236.6218,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:48.236Z"
+  },
+  {
+    "id": 1778523528034.8696,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:48.034Z"
+  },
+  {
+    "id": 1778523525941.4268,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:45.941Z"
+  },
+  {
+    "id": 1778523525931.5845,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:45.931Z"
+  },
+  {
+    "id": 1778523525295.5105,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:45.295Z"
+  },
+  {
+    "id": 1778523525285.4795,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:45.285Z"
+  },
+  {
+    "id": 1778523525088.3682,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:45.088Z"
+  },
+  {
+    "id": 1778523523244.2793,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:43.244Z"
+  },
+  {
+    "id": 1778523522834.8242,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:42.834Z"
+  },
+  {
+    "id": 1778523522253.3633,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:42.253Z"
+  },
+  {
+    "id": 1778523522247.6392,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:42.247Z"
+  },
+  {
+    "id": 1778523522057.0037,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:42.057Z"
+  },
+  {
+    "id": 1778523520258.5137,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:40.258Z"
+  },
+  {
+    "id": 1778523520199.303,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:40.199Z"
+  },
+  {
+    "id": 1778523519280.6213,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:39.280Z"
+  },
+  {
+    "id": 1778523519278.044,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:39.278Z"
+  },
+  {
+    "id": 1778523519069.3972,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:39.069Z"
+  },
+  {
+    "id": 1778523517315.7996,
+    "type": "warning",
+    "message": "CPU — CPU critique : 100%",
+    "timestamp": "2026-05-11T18:18:37.315Z"
+  },
+  {
+    "id": 1778523517313.2173,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:37.313Z"
+  },
+  {
+    "id": 1778523517270.2595,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:37.270Z"
+  },
+  {
+    "id": 1778523516300.5205,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:36.300Z"
+  },
+  {
+    "id": 1778523516283.3584,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:36.283Z"
+  },
+  {
+    "id": 1778523516159.0366,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:36.159Z"
+  },
+  {
+    "id": 1778523514606.3594,
+    "type": "warning",
+    "message": "CPU — CPU critique : 100%",
+    "timestamp": "2026-05-11T18:18:34.606Z"
+  },
+  {
+    "id": 1778523514605.3271,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:34.605Z"
+  },
+  {
+    "id": 1778523514473.0808,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:34.473Z"
+  },
+  {
+    "id": 1778523513244.1567,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:33.244Z"
+  },
+  {
+    "id": 1778523513240.8584,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:33.240Z"
+  },
+  {
+    "id": 1778523513095.7966,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:33.095Z"
+  },
+  {
+    "id": 1778523511364.9827,
+    "type": "warning",
+    "message": "CPU — CPU critique : 80%",
+    "timestamp": "2026-05-11T18:18:31.364Z"
+  },
+  {
+    "id": 1778523511363.1785,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:31.363Z"
+  },
+  {
+    "id": 1778523511312.055,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:31.312Z"
+  },
+  {
+    "id": 1778523510283.5664,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:30.283Z"
+  },
+  {
+    "id": 1778523510280.419,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:30.280Z"
+  },
+  {
+    "id": 1778523510040.8708,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:30.040Z"
+  },
+  {
+    "id": 1778523508241.354,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:28.241Z"
+  },
+  {
+    "id": 1778523508200.752,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:28.200Z"
+  },
+  {
+    "id": 1778523507290.6445,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:27.290Z"
+  },
+  {
+    "id": 1778523507286.1296,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:27.286Z"
+  },
+  {
+    "id": 1778523507086.9358,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:27.086Z"
+  },
+  {
+    "id": 1778523504914.9106,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:24.914Z"
+  },
+  {
+    "id": 1778523504909.218,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:24.909Z"
+  },
+  {
+    "id": 1778523504233.6086,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:24.233Z"
+  },
+  {
+    "id": 1778523504231.5842,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:24.231Z"
+  },
+  {
+    "id": 1778523504028.6016,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:24.028Z"
+  },
+  {
+    "id": 1778523502317.8037,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:22.317Z"
+  },
+  {
+    "id": 1778523502231.6006,
+    "type": "info",
+    "message": "Collecte des métriques locales",
+    "timestamp": "2026-05-11T18:18:22.231Z"
+  },
+  {
+    "id": 1778523501259.8079,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent MAIL-01",
+    "timestamp": "2026-05-11T18:18:21.259Z"
+  },
+  {
+    "id": 1778523501248.2563,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent DB-01",
+    "timestamp": "2026-05-11T18:18:21.248Z"
+  },
+  {
+    "id": 1778523501027.1504,
+    "type": "info",
+    "message": "Métriques reçues depuis l’agent WEB-01",
+    "timestamp": "2026-05-11T18:18:21.027Z"
+  }
+]
